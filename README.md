@@ -1,5 +1,9 @@
 <img width="1556" height="651" alt="image" src="https://github.com/user-attachments/assets/0d165017-7e54-41a5-8855-18e07d2c67a4" />
 
+
+<img width="1901" height="952" alt="Captura de tela 2026-01-29 223532" src="https://github.com/user-attachments/assets/1853b5ba-3981-445b-ab95-68696795585f" />
+
+
  
  
  
@@ -46,3 +50,4 @@ src/           → scripts de treino e deploy
 <hr>
 
 <p align="center">Feito com ❤️ no Azure Machine Learning 🚀</p>
+
